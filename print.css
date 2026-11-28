@@ -1,0 +1,48 @@
+@page {
+  size: A4;
+  margin: 14mm 15mm;
+}
+
+@media print {
+  :root {
+    --ink: #202b25;
+    --muted: #4d554e;
+    --paper: #fff;
+    --line: #cfcfc5;
+  }
+  body {
+    color: var(--ink);
+    background: #fff;
+    font-size: 9pt;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .skip-link, .section-nav, .print-button, .explore-link, .hero-art, .hero-note { display: none !important; }
+  .masthead { color: var(--ink); background: #fff; }
+  .topline { width: 100%; height: auto; padding: 0 0 6mm; border-bottom: 1px solid #cfcfc5; }
+  .brand-mark { color: var(--sea); border-color: var(--sea); }
+  .brand small, .location { color: var(--muted); }
+  .hero { width: 100%; min-height: 0; overflow: visible; }
+  .hero-copy { width: 100%; padding: 7mm 0 4mm; }
+  .hero .eyebrow { color: var(--coral); }
+  .hero h1 { font-size: 34pt; }
+  .hero h1 em { color: var(--coral); }
+  .hero-description { max-width: 100%; margin: 3mm 0 0; color: var(--muted); }
+  main { width: 100%; }
+  .menu-intro { padding: 7mm 0 4mm; }
+  .menu-intro h2 { font-size: 25pt; }
+  .menu-intro > p:not(.eyebrow) { margin: 1mm 0 3mm; }
+  .menu-sections { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6mm 10mm; padding: 5mm 0; }
+  .menu-section { break-inside: avoid; }
+  .section-heading { min-height: 0; margin-bottom: 2mm; }
+  .section-heading h2 { margin-bottom: 2mm; font-size: 17pt; }
+  .dish { padding: 2mm 0; }
+  .dish dt { font-size: 8.5pt; }
+  .dish dd { font-size: 7pt; }
+  .badge { padding: 0 1.5mm; font-size: 6pt; }
+  .menu-note { margin: 3mm 0 0; padding: 3mm; background: #f3f1e9 !important; }
+  .footer { min-height: 0; margin-top: 5mm; padding: 4mm 0 0; border-top: 1px solid #cfcfc5; color: var(--ink); background: #fff; }
+  .footer-brand .brand-mark { color: var(--sea); border-color: var(--sea); }
+  .footer-brand small, .footer > p { color: var(--muted); }
+  a { text-decoration: none; }
+}
